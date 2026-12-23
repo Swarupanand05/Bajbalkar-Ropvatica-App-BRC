@@ -1,0 +1,24 @@
+﻿# Build & Tooling
+**/build/
+**/.dart_tool/
+**/.gradle/
+**/node_modules/
+**/dist/
+**/ephemeral/
+**/.symlinks/
+**/.idea/
+*.apk
+*.aab
+
+# Local Secrets & Signing (Never Commit)
+**/.env
+**/.env.*
+!**/.env.example
+**/local.properties
+**/key.properties
+**/*.jks
+**/*.keystore
+**/*.pfx
+**/*.p12
+**/google-services.json
+**/firebase-credentials.json

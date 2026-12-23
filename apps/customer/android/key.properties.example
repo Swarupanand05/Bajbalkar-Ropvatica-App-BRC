@@ -1,0 +1,9 @@
+# ─────────────────────────────────────────────────────────────────
+# Bajbalkar Ropvatika — Android Release Keystore Configuration Template
+# Copy this file to key.properties and provide offline keystore credentials.
+# NEVER commit key.properties or .jks files to git!
+# ─────────────────────────────────────────────────────────────────
+storePassword=CHANGE_THIS_KEYSTORE_PASSWORD
+keyPassword=CHANGE_THIS_KEY_PASSWORD
+keyAlias=ropvatika_release
+storeFile=../ropvatika_release.jks

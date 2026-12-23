@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="splash_bg_light">#FFFFFF</color>
+    <color name="splash_bg_dark">#0B141A</color>
+    <color name="brand_primary">#0F5A2B</color>
+    <color name="brand_primary_dark">#07381A</color>
+    <color name="brand_secondary">#25D366</color>
+</resources>
